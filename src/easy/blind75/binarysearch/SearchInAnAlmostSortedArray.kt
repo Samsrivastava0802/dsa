@@ -1,5 +1,5 @@
 package easy.blind75.binarysearch
-
+//altost
 
 fun main() {
     val arr = intArrayOf(10 ,3 ,40 ,20 ,50, 80, 70)

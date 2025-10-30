@@ -1,5 +1,5 @@
 package easy.blind75.binarysearch
-
+// minn pages
 fun main() {
     val arr = intArrayOf(15, 17, 20)
     val x = 5

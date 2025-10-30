@@ -1,5 +1,7 @@
 package easy.blind75.binarysearch
 
+
+//peak elwment
 fun main() {
      val arr = intArrayOf(1, 2, 1, 3, 5, 6, 4)
     //[1,2,3,4,6]

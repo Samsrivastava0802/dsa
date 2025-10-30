@@ -1,11 +1,12 @@
 package easy.blind75.binarysearch
-
+// agnostic
 fun main() {
     //val arr = intArrayOf(20, 17, 15, 14, 13, 12, 5, 9, 4, 6)
     val arr = intArrayOf(6,8,22,77,450,900,5333)
     val target = 21
     val result = search2(arr, target)
     println(result)
+
 
 }
 

@@ -1,5 +1,7 @@
 package easy.blind75.binarysearch
 
+
+// min rotared
 // nums = [3,4,5,1,2]
 // output = 1
 fun main() {

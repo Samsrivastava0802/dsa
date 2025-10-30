@@ -1,5 +1,5 @@
 package easy.blind75.binarysearch
-
+// matrix 1st
 fun main() {
     val twoDArray: Array<IntArray> = arrayOf(
         intArrayOf(1,3,5,7),

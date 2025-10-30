@@ -20,6 +20,3 @@ fun containsDuplicate(nums: IntArray): Boolean {
     return false
 }
 
-/*
-
- */

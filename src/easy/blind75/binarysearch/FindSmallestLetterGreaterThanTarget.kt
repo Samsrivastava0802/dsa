@@ -1,5 +1,5 @@
 package easy.blind75.binarysearch
-
+// letter
 fun main() {
     val arr = charArrayOf('x','x','y','y')
     val x = 'z'
